@@ -1,0 +1,44 @@
+{
+  "frozen_release": "8.0",
+  "questions": 3202,
+  "writing": 66,
+  "by_type": {
+    "choose": 557,
+    "classify": 173,
+    "fill": 872,
+    "match": 176,
+    "mcq": 1169,
+    "order": 255
+  },
+  "by_level": {
+    "1": 896,
+    "2": 1541,
+    "3": 765
+  },
+  "by_topic": {
+    "cau-don": 152,
+    "cau-ghep": 133,
+    "chinh-ta": 411,
+    "da-nghia": 201,
+    "dai-ket": 100,
+    "dau-cau": 93,
+    "do-chu": 48,
+    "doc-hieu": 229,
+    "dong-am": 59,
+    "dong-nghia": 216,
+    "sap-xep": 176,
+    "sua-loi-cau": 33,
+    "thanh-ngu": 372,
+    "trai-nghia": 188,
+    "tu-loai": 135,
+    "tu-tu": 174,
+    "van-hoa": 121,
+    "von-tu": 361
+  },
+  "question_ids_unique": true,
+  "zero_artificial_cycles": true,
+  "integrity_check": "ok",
+  "structural_issues": [],
+  "structural_issue_count": 0,
+  "status_note": "Ngân hàng 3202 câu hỏi Tiếng Việt lớp 5 độc lập 100% (18 chuyên đề chuẩn GDPT 2018 & dự báo 2026) và 66 đề văn tự luận theo đúng 4 kỳ thi: Sơ khảo, Thi Hương, Thi Hội, Thi Đình."
+}

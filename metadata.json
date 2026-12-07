@@ -1,0 +1,6 @@
+{
+  "name": "Việt Ngữ Smart 5 V5.0 - Ôn Luyện Trạng Nguyên Cấp Trường Đến Quốc Gia",
+  "description": "Hệ thống ôn luyện Tiếng Việt lớp 5 với 2.876 câu hỏi chuẩn hóa, 45 đề viết Thi Đình, 15 chuyên đề kiến thức và các phần chơi tương tác Chuột Vàng Tài Ba, Mèo Con Nhanh Nhẹn, Trâu Vàng Uyên Bác từ cấp Trường đến cấp Quốc gia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

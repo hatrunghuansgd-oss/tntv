@@ -1,0 +1,4 @@
+# Save this file as .dev.vars and enter your own values; never commit it.
+SETUP_TOKEN=replace_with_long_random_secret
+INITIAL_ADMIN_PASSWORD=enter_the_password_requested_by_owner
+INITIAL_TEACHER_PASSWORD=enter_the_password_requested_by_owner

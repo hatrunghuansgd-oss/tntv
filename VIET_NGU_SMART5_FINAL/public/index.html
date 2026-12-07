@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#264f66" />
+<meta name="description" content="Việt Ngữ Smart 5: học Tiếng Việt lớp 5, luyện sáu dạng bài, thi thử, giao bài và theo dõi tiến bộ." />
+<title>Việt Ngữ Smart 5 · Học vui, hiểu sâu</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div id="authPage" class="auth-wrap">
+  <div class="auth-decoration"><span class="decor-star">✦</span><span class="decor-star other">✧</span></div>
+  <div class="auth-copy">
+    <div class="logo-mark">V<span>5</span><i>✿</i></div>
+    <span class="eyebrow white">KHÔNG GIAN TRI THỨC TIẾNG VIỆT LỚP 5</span>
+    <h1>Mỗi ngày một điều hay,<br /><em>mỗi bài thêm một bước tiến.</em></h1>
+    <p>Thử sức với sáu dạng thi quen thuộc, khám phá kho Tiếng Việt phong phú và lớn lên qua mỗi bài học.</p>
+    <div class="auth-chips"><span>🌼 Học kiến thức</span><span>🧩 6 dạng trò chơi</span><span>🏆 10 chặng chinh phục</span></div>
+    <svg class="hero-illustration" viewBox="0 0 440 260" aria-hidden="true">
+      <defs><linearGradient id="cover" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffca75"/><stop offset="1" stop-color="#fa8b83"/></linearGradient></defs>
+      <circle cx="346" cy="97" r="69" fill="#9ecfc1" opacity=".33"/>
+      <path d="M48 222Q121 164 195 215T380 210" fill="none" stroke="#e9f2d7" stroke-width="4" stroke-dasharray="8 13"/>
+      <g transform="translate(128 35) rotate(-8 80 96)"><rect x="13" y="42" width="169" height="172" rx="24" fill="#f3f0e5" opacity=".3"/>
+        <rect x="0" y="30" width="171" height="169" rx="21" fill="url(#cover)" stroke="#fce1a9" stroke-width="5"/>
+        <path d="M24 54V174M147 54V174" stroke="#c95867" stroke-width="4" opacity=".4"/>
+        <path d="M34 83Q87 53 136 83M34 103Q83 76 136 103" fill="none" stroke="#fff1dd" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="65" cy="129" r="6" fill="#4e3c48"/><circle cx="115" cy="129" r="6" fill="#4e3c48"/>
+        <circle cx="52" cy="145" r="11" fill="#e76e7d" opacity=".6"/><circle cx="127" cy="145" r="11" fill="#e76e7d" opacity=".6"/>
+        <path d="M78 146Q91 162 104 146" fill="none" stroke="#4e3c48" stroke-width="4" stroke-linecap="round"/>
+        <path d="M14 34Q85-24 161 34L144 44Q79 6 26 49Z" fill="#354e7b"/><path d="M91 11L90-8" stroke="#f8db89" stroke-width="4"/>
+      </g>
+      <g fill="#fff1bd"><path d="M80 68l10 21 23 5-23 7-9 19-8-21-22-7 22-6z"/><path d="M351 165l7 15 16 3-15 5-8 16-6-17-16-5 16-4z"/></g>
+      <g fill="none" stroke="#eaf8ef" stroke-width="5" stroke-linecap="round"><path d="M331 43l16 14M334 62l25-4"/><path d="M43 157l10-19M65 166l-2-19"/></g>
+    </svg>
+  </div>
+  <section class="auth-card" id="authCard"><div class="loading-message">Đang kết nối lớp học...</div></section>
+</div>
+<div class="app-shell hidden" id="appShell">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-head"><div class="logo-mark small">V<span>5</span><i>✿</i></div><div><strong>VIỆT NGỮ<br/>SMART 5</strong><small>HỌC VUI · HIỂU SÂU</small></div></div>
+    <div class="grade-tile"><span>🌟</span><div><b>Hành trình lớp 5</b><small>Cùng em vươn xa</small></div></div>
+    <nav id="navLinks" aria-label="Điều hướng"></nav>
+    <div class="sidebar-tail"><span class="leaf">✺</span><strong>Mỗi câu đúng là một bông hoa tri thức!</strong><small>Phiên bản ôn luyện độc lập, không phải website chính thức của cuộc thi.</small></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><button class="mobile-menu" id="menuToggle" aria-label="Mở menu">☰</button><div class="breadcrumb"><span class="eyebrow" id="viewType">HỌC TẬP THÔNG MINH</span><strong id="pageTitle">Góc học tập</strong></div><div class="top-user"><div class="welcome-chip" id="userChip"></div><button class="icon-button" id="logoutBtn" title="Đăng xuất" aria-label="Đăng xuất">⇥</button></div></header>
+    <main id="mainContent" class="main-content" tabindex="-1"></main>
+    <footer class="site-footer">VIỆT NGỮ SMART 5 · Học kiến thức để hiểu sâu, không chỉ luyện tốc độ làm bài · Nội dung mô phỏng độc lập</footer>
+  </div>
+</div>
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+<div id="modal" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+<script src="/app.js" defer></script>
+</body>
+</html>

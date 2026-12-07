@@ -1,0 +1,1007 @@
+[
+  {
+    "id": "VN5-VIET-001",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tả cảnh",
+    "prompt": "Hãy tả một góc sân trường mà em yêu thích. Sử dụng ít nhất một hình ảnh so sánh hoặc nhân hóa.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-002",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tả cảnh",
+    "prompt": "Viết bài văn tả buổi sáng ở nơi em sống, chú ý trình tự quan sát.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-003",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tả người",
+    "prompt": "Tả một người lao động mà em kính trọng, làm nổi bật tính cách qua hành động.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-004",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tả người",
+    "prompt": "Tả một người thân đã giúp em vượt qua một khó khăn trong học tập.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-005",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Kể chuyện",
+    "prompt": "Kể lại một lần em dũng cảm nhận lỗi và sửa lỗi.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-006",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Kể chuyện",
+    "prompt": "Kể một việc tốt nhỏ nhưng làm thay đổi cách em nhìn nhận người khác.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-007",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Kể chuyện",
+    "prompt": "Tưởng tượng cây bàng trong sân trường kể chuyện về các thế hệ học sinh.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-008",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Kể chuyện",
+    "prompt": "Viết tiếp câu chuyện khi em nhặt được một cuốn sổ ghi những điều tốt đẹp.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-009",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Cảm thụ",
+    "prompt": "Giải thích vì sao câu tục ngữ “Có công mài sắt, có ngày nên kim” vẫn có ý nghĩa với học sinh hôm nay.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-010",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Cảm thụ",
+    "prompt": "Nêu cách hiểu của em về lòng biết ơn qua câu “Ăn quả nhớ kẻ trồng cây”.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-011",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Cảm thụ",
+    "prompt": "Viết đoạn văn nêu cảm xúc khi đọc bài thơ tự chọn về quê hương mà em được phép sử dụng.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-012",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Cảm thụ",
+    "prompt": "Từ hình ảnh cây non vượt qua nắng gió, viết đoạn văn về ý chí kiên trì.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-013",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Nghị luận ngắn",
+    "prompt": "Có ý kiến cho rằng đọc sách giấy và đọc sách điện tử đều có ích. Em nghĩ sao?",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-014",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Nghị luận ngắn",
+    "prompt": "Theo em, học sinh nên làm gì khi thấy bạn bị trêu chọc vì khác biệt?",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-015",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Nghị luận ngắn",
+    "prompt": "Vì sao biết lắng nghe quan trọng không kém việc nói hay?",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-016",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Nghị luận ngắn",
+    "prompt": "Trình bày suy nghĩ về việc sử dụng điện thoại có trách nhiệm.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-017",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Thuyết minh đơn giản",
+    "prompt": "Giới thiệu một lễ hội truyền thống em tìm hiểu được, nêu điều em yêu thích.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-018",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Thuyết minh đơn giản",
+    "prompt": "Giới thiệu một món ăn hoặc đồ thủ công đặc trưng của quê hương.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-019",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Thuyết minh đơn giản",
+    "prompt": "Viết đoạn giới thiệu một cuốn sách em đã đọc và muốn chia sẻ.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-020",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Thuyết minh đơn giản",
+    "prompt": "Giới thiệu một di tích lịch sử hoặc bảo tàng em đã tìm hiểu.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-021",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Viết thư",
+    "prompt": "Viết thư cảm ơn một người đã giúp em trong học tập.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-022",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Viết thư",
+    "prompt": "Viết thư khuyên một người bạn chăm đọc sách, nêu lí do cụ thể.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-023",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Viết thư",
+    "prompt": "Viết thư kể cho người thân về một hoạt động bảo vệ môi trường của lớp.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-024",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Viết thư",
+    "prompt": "Viết thư xin lỗi một người em đã vô tình làm buồn và nói cách khắc phục.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-025",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Miêu tả sáng tạo",
+    "prompt": "Tả một cơn mưa bằng ít nhất ba giác quan khác nhau.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-026",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Miêu tả sáng tạo",
+    "prompt": "Tưởng tượng một trang sách kể lại chuyến đi từ thư viện đến tay bạn đọc.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-027",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Kể sáng tạo",
+    "prompt": "Viết câu chuyện ngắn về chú chim học cách bay sau nhiều lần thử.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-028",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Kể sáng tạo",
+    "prompt": "Kể chuyện hai người bạn cùng sửa một chiếc cầu giấy bị hỏng.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-029",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Viết đoạn",
+    "prompt": "Viết đoạn văn nêu ba điều em học được khi tham gia câu lạc bộ đọc sách.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-030",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Viết đoạn",
+    "prompt": "Viết đoạn văn trình bày việc cần làm để giữ gìn sự trong sáng của tiếng Việt.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "original_2026_11",
+    "review_status": "pending_review",
+    "notes": "Rubric tự xây dựng để luyện tập; không phải thang chấm chính thức Thi Đình 2026–2027."
+  },
+  {
+    "id": "VN5-VIET-031",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tả cảnh nâng cao (Thi Đình)",
+    "prompt": "Hãy tả lại cảnh một dòng sông hoặc cánh đồng quê hương vào buổi bình minh hoặc hoàng hôn, trong bài có sử dụng ít nhất hai hình ảnh so sánh và hai hình ảnh nhân hóa.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, biện pháp tu từ": 15,
+      "Chính tả và trình bày": 10,
+      "Cảm xúc sáng tạo": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề luyện tự luận nâng cao mô phỏng vòng Thi Đình."
+  },
+  {
+    "id": "VN5-VIET-032",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tả người nâng cao (Thi Đình)",
+    "prompt": "Viết bài văn tả thầy giáo hoặc cô giáo đã để lại cho em ấn tượng sâu sắc nhất trong những năm học tiểu học.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Khắc họa ngoại hình & cử chỉ": 15,
+      "Chính tả và trình bày": 10,
+      "Tình cảm chân thành": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề luyện tự luận chủ điểm Tôn sư trọng đạo."
+  },
+  {
+    "id": "VN5-VIET-033",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Cảm thụ văn học (Thi Đình)",
+    "prompt": "Viết đoạn văn (khoảng 10–12 câu) nêu cảm nhận của em về vẻ đẹp của thiên nhiên và lòng biết ơn người lao động qua đoạn thơ trong bài “Hạt gạo làng ta” của nhà thơ Trần Đăng Khoa.",
+    "rubric": {
+      "Nêu đúng nội dung & nghệ thuật": 15,
+      "Bố cục đoạn văn chặt chẽ": 15,
+      "Diễn đạt giàu hình ảnh": 15,
+      "Chính tả và ngữ pháp": 10,
+      "Liên hệ bản thân": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề cảm thụ thơ đặc trưng của vòng thi cấp Tỉnh – Quốc gia."
+  },
+  {
+    "id": "VN5-VIET-034",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Kể chuyện sáng tạo (Thi Đình)",
+    "prompt": "Kể lại một câu chuyện về lòng trung thực hoặc tinh thần giúp đỡ người khó khăn mà em đã chứng kiến hoặc trực tiếp tham gia.",
+    "rubric": {
+      "Cốt truyện rõ ràng, ý nghĩa": 15,
+      "Bố cục 3 phần mạch lạc": 15,
+      "Lời kể và chi tiết sinh động": 15,
+      "Chính tả và dấu câu": 10,
+      "Bài học rút ra sâu sắc": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề kể chuyện rèn luyện phẩm chất học sinh lớp 5."
+  },
+  {
+    "id": "VN5-VIET-035",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Nghị luận nhỏ tuổi (Thi Đình)",
+    "prompt": "Tục ngữ Việt Nam có câu: “Có công mài sắt, có ngày nên kim.” Em hãy viết một bài văn ngắn giải thích ý nghĩa câu tục ngữ đó và kể một tấm gương kiên trì trong học tập mà em biết.",
+    "rubric": {
+      "Giải thích đúng nghĩa đen & bóng": 15,
+      "Bố cục và lập luận rõ ràng": 15,
+      "Dẫn chứng phù hợp, thuyết phục": 15,
+      "Chính tả và câu ghép chuẩn": 10,
+      "Liên hệ rèn luyện bản thân": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề tự luận bàn về câu tục ngữ Việt Nam ở vòng Thi Đình."
+  },
+  {
+    "id": "VN5-VIET-036",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tả đồ vật gắn bó",
+    "prompt": "Tả một cuốn sách hoặc món đồ dùng học tập đã đồng hành cùng em suốt năm học lớp 5.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề luyện tả đồ vật lớp 5."
+  },
+  {
+    "id": "VN5-VIET-037",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tả cây cối bốn mùa",
+    "prompt": "Tả một loài cây trên sân trường (như cây phượng vĩ, cây bàng, cây bằng lăng) gắn với những kỉ niệm tuổi học trò của em.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Diễn đạt, vốn từ": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề luyện tả cây cối gắn với kỉ niệm cuối cấp Tiểu học."
+  },
+  {
+    "id": "VN5-VIET-038",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Bảo vệ môi trường (Thi Đình)",
+    "prompt": "Viết một bức thư hoặc bài văn ngắn gửi các bạn học sinh cùng trang lứa để chia sẻ những việc làm thiết thực bảo vệ môi trường xanh – sạch – đẹp ở trường học và nơi sinh sống.",
+    "rubric": {
+      "Đáp ứng đúng hình thức & nội dung": 15,
+      "Bố cục và mạch lạc": 15,
+      "Giải pháp thiết thực, thuyết phục": 15,
+      "Chính tả và trình bày": 10,
+      "Lời văn truyền cảm hứng": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề viết theo chủ điểm Bảo vệ môi trường và Công dân nhỏ tuổi."
+  },
+  {
+    "id": "VN5-VIET-039",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Cảm thụ ca dao (Thi Đình)",
+    "prompt": "Viết đoạn văn (10–12 câu) nêu suy nghĩ của em về bài học đoàn kết qua câu ca dao: “Một cây làm chẳng nên non / Ba cây chụm lại nên hòn núi cao.”",
+    "rubric": {
+      "Hiểu đúng hình ảnh ẩn dụ": 15,
+      "Bố cục đoạn văn chặt chẽ": 15,
+      "Diễn đạt, dùng từ": 15,
+      "Chính tả và liên kết câu": 10,
+      "Liên hệ tập thể lớp": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề cảm thụ ca dao tục ngữ vòng Quốc gia."
+  },
+  {
+    "id": "VN5-VIET-040",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tự hào Việt Nam (Thi Đình)",
+    "prompt": "Giới thiệu và tả lại một danh lam thắng cảnh hoặc di tích lịch sử của quê hương, đất nước Việt Nam mà em từng được đến thăm hoặc tìm hiểu qua sách báo.",
+    "rubric": {
+      "Thông tin chính xác, chân thực": 15,
+      "Bố cục và mạch lạc": 15,
+      "Miêu tả sinh động, giàu cảm xúc": 15,
+      "Chính tả và viết hoa tên riêng": 10,
+      "Thể hiện niềm tự hào dân tộc": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề viết tích hợp kiến thức Văn hóa – Lịch sử – Địa lí Việt Nam."
+  },
+  {
+    "id": "VN5-VIET-041",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tả cảnh cơn mưa",
+    "prompt": "Tả một cơn mưa rào mùa hạ trên quê hương em từ lúc mây đen kéo đến cho tới khi mưa tạnh và nắng bừng lên.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Trình tự thời gian hợp lí": 15,
+      "Từ láy và hình ảnh miêu tả": 15,
+      "Chính tả và trình bày": 10,
+      "Sáng tạo phù hợp": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề tả cảnh theo trình tự thời gian."
+  },
+  {
+    "id": "VN5-VIET-042",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tả người thân yêu",
+    "prompt": "Tả người mẹ hoặc người cha của em đang chăm chú làm việc hoặc chăm sóc gia đình.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Tả hoạt động làm nổi bật phẩm chất": 15,
+      "Chính tả và trình bày": 10,
+      "Cảm xúc yêu thương, biết ơn": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề tả người trong hoạt động."
+  },
+  {
+    "id": "VN5-VIET-043",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Kể chuyện lịch sử",
+    "prompt": "Kể lại câu chuyện về một vị anh hùng dân tộc hoặc một vị Trạng nguyên Việt Nam (như Nguyễn Hiền, Lương Thế Vinh, Mạc Đĩnh Chi, Trần Quốc Toản, Kim Đồng) mà em kính phục.",
+    "rubric": {
+      "Sự kiện chính xác, không bịa đặt": 15,
+      "Bố cục 3 phần rõ ràng": 15,
+      "Lời văn trang trọng, sinh động": 15,
+      "Chính tả và tên riêng": 10,
+      "Nêu bài học noi gương": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề kể chuyện danh nhân lịch sử Việt Nam."
+  },
+  {
+    "id": "VN5-VIET-044",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Ước mơ của em",
+    "prompt": "Viết bài văn kể về ước mơ nghề nghiệp trong tương lai của em và những việc em đang rèn luyện ngay từ hôm nay để biến ước mơ đó thành hiện thực.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Lí do và kế hoạch thuyết phục": 15,
+      "Chính tả và trình bày": 10,
+      "Cảm xúc trong sáng": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề viết theo chủ điểm Ước mơ và Sáng tạo."
+  },
+  {
+    "id": "VN5-VIET-045",
+    "grade": 5,
+    "type": "essay",
+    "topic": "Tình bạn học đường",
+    "prompt": "Kể lại một kỉ niệm đẹp và đáng nhớ nhất giữa em và một người bạn thân trong những năm học dưới mái trường Tiểu học.",
+    "rubric": {
+      "Đáp ứng yêu cầu đề": 15,
+      "Bố cục và mạch lạc": 15,
+      "Chi tiết chân thực, cảm động": 15,
+      "Chính tả và trình bày": 10,
+      "Tình cảm trong sáng": 5
+    },
+    "total_points": 60,
+    "origin": "national_2026",
+    "review_status": "approved",
+    "notes": "Đề viết lưu giữ kỉ niệm tuổi học trò lớp 5."
+  },
+  {
+    "id": "writing_vn5_046",
+    "topic": "Tả cảnh quê hương",
+    "prompt": "Em hãy viết bài văn miêu tả cảnh một dòng sông hoặc cánh đồng lúa quê em vào buổi sáng mùa gặt rộn ràng.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_047",
+    "topic": "Tả người thân yêu",
+    "prompt": "Em hãy viết bài văn tả người thầy hoặc người cô giáo chủ nhiệm đã tận tình dìu dắt em trong năm học lớp 5.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_048",
+    "topic": "Tả cảnh trường học",
+    "prompt": "Em hãy viết bài văn miêu tả sân trường em vào giờ ra chơi hoặc trong buổi lễ chào cờ đầu tuần đầy trang nghiêm.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_049",
+    "topic": "Nghị luận thiếu nhi",
+    "prompt": "Bàn về câu tục ngữ “Có công mài sắt, có ngày nên kim”, em hãy viết đoạn văn (hoặc bài văn ngắn) nêu suy nghĩ của mình về lòng kiên trì trong học tập.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_050",
+    "topic": "Cảm thụ văn học Thi Đình",
+    "prompt": "Viết đoạn văn (10–12 câu) nêu cảm nhận của em về vẻ đẹp của hình ảnh cây tre Việt Nam trong bài thơ “Tre Việt Nam” của nhà thơ Nguyễn Duy.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_051",
+    "topic": "Kể chuyện sáng tạo",
+    "prompt": "Hãy kể lại một kỉ niệm sâu sắc khi em cùng các bạn trong lớp tham gia một hoạt động bảo vệ môi trường hoặc giúp đỡ bạn có hoàn cảnh khó khăn.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_052",
+    "topic": "Tả cảnh thiên nhiên",
+    "prompt": "Em hãy viết bài văn miêu tả một cơn mưa rào mùa hạ trên quê hương em từ lúc mây đen kéo đến cho tới khi mưa tạnh, cầu vồng hiện ra.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_053",
+    "topic": "Cảm thụ văn học Thi Đình",
+    "prompt": "Nêu cảm nhận của em về tình cảm thiêng liêng đối với hạt gạo và người nông dân qua bài thơ “Hạt gạo làng ta” của nhà thơ Trần Đăng Khoa.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_054",
+    "topic": "Tả người lao động",
+    "prompt": "Em hãy viết bài văn tả một bác nông dân, một chú công nhân hoặc một chú bộ đội đang hăng say làm nhiệm vụ.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_055",
+    "topic": "Thư tín & Giao tiếp",
+    "prompt": "Viết một bức thư gửi cho một người bạn ở miền xa để giới thiệu về một di tích lịch sử hoặc lễ hội truyền thống tốt đẹp ở quê hương em.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_056",
+    "topic": "Tả đồ vật gắn bó",
+    "prompt": "Em hãy viết bài văn tả cuốn sách Tiếng Việt lớp 5 hoặc chiếc cặp sách thân thương đã đồng hành cùng em suốt năm học cuối cấp Tiểu học.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_057",
+    "topic": "Nghị luận thiếu nhi",
+    "prompt": "Từ câu tục ngữ “Uống nước nhớ nguồn”, em hãy viết đoạn văn trình bày suy nghĩ về lòng biết ơn ông bà, cha mẹ và các thế hệ cha anh đi trước.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_058",
+    "topic": "Tả cảnh danh lam thắng cảnh",
+    "prompt": "Em hãy viết bài văn miêu tả một danh lam thắng cảnh hoặc di tích lịch sử của đất nước Việt Nam mà em từng được đến thăm hoặc biết qua sách báo.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_059",
+    "topic": "Cảm thụ văn học Thi Đình",
+    "prompt": "Phân tích cái hay của biện pháp so sánh và nhân hóa trong khổ thơ: “Mặt trời xuống biển như hòn lửa / Sóng đã cài then, đêm sập cửa.” (Huy Cận).",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  },
+  {
+    "id": "writing_vn5_060",
+    "topic": "Tả cảnh đêm trăng",
+    "prompt": "Em hãy viết bài văn miêu tả vẻ đẹp thanh bình của làng quê (hoặc khu phố) nơi em ở trong một đêm trăng rằm Trung thu sáng tỏ.",
+    "rubric": {
+      "Bố cục 3 phần (Mở bài - Thân bài - Kết bài) rõ ràng, mạch lạc": 15,
+      "Dùng từ ngữ giàu hình ảnh, sử dụng đúng biện pháp so sánh/nhân hóa": 20,
+      "Viết đúng chính tả, ngữ pháp, câu ghép và phép liên kết câu": 15,
+      "Cảm xúc chân thành, sáng tạo, mang dấu ấn riêng của học sinh lớp 5": 10
+    },
+    "total_points": 60,
+    "note": "Đề tự luận chuẩn vòng Thi Hội (Cấp Tỉnh) & Thi Đình (Cấp Quốc gia) lớp 5."
+  }
+]
